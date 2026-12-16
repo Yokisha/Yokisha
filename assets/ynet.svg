@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-label="Y-Net variant: one shared encoder with separate decoders for IRF and DME" font-family="Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="998" height="468" rx="10" fill="#fff" stroke="#d0d0d0"/>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#111"/></marker></defs>
+<path d="M187 170.0V48Q187 38 197 38H657Q667 38 667 48V70.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M187 300.0V422Q187 432 197 432H657Q667 432 667 422V400.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M237 182.0V59Q237 49 247 49H607Q617 49 617 59V82.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M237 288.0V411Q237 421 247 421H607Q617 421 617 411V388.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M287 194.0V70Q287 60 297 60H557Q567 60 567 70V94.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M287 276.0V400Q287 410 297 410H557Q567 410 567 400V376.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M337 205.0V81Q337 71 347 71H507Q517 71 517 81V105.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<path d="M337 265.0V389Q337 399 347 399H507Q517 399 517 389V365.0" stroke="#999" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<rect x="32" y="193" width="84" height="84" rx="3" fill="#111"/>
+<path d="M36 221Q58 215 74 227T112 219" stroke="#eee" stroke-width="2.2" fill="none"/>
+<path d="M36 231Q58 225 74 237T112 229" stroke="#888" stroke-width="2.2" fill="none"/>
+<path d="M36 241Q58 235 74 247T112 239" stroke="#bbb" stroke-width="2.2" fill="none"/>
+<path d="M36 253Q58 247 74 259T112 251" stroke="#fff" stroke-width="2.2" fill="none"/>
+<text x="74" y="297" font-size="14" font-weight="600" fill="#111" text-anchor="middle">OCT B-scan</text>
+<path d="M120 235L166 235" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="170" y="170.0" width="34" height="130" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="187" y="239" font-size="12" font-weight="600" fill="#111" text-anchor="middle">64</text>
+<rect x="220" y="182.0" width="34" height="106" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="237" y="239" font-size="12" font-weight="600" fill="#111" text-anchor="middle">128</text>
+<rect x="270" y="194.0" width="34" height="82" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="287" y="239" font-size="12" font-weight="600" fill="#111" text-anchor="middle">256</text>
+<rect x="320" y="205.0" width="34" height="60" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="337" y="239" font-size="12" font-weight="600" fill="#111" text-anchor="middle">512</text>
+<rect x="390" y="212.0" width="34" height="46" rx="3" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="407" y="239" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">1024</text>
+<path d="M358 235L386 235" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="202" y="313" width="120" height="20" fill="#fff"/>
+<text x="262" y="327" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Shared encoder</text>
+<text x="407" y="279" font-size="12" font-weight="400" fill="#444" text-anchor="middle">Bottleneck</text>
+<path d="M428 235C465 235 455 135 494 135" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="500" y="105.0" width="34" height="60" rx="3" fill="#e4e4e4" stroke="#111" stroke-width="1.2"/>
+<text x="517" y="139" font-size="12" font-weight="600" fill="#111" text-anchor="middle">512</text>
+<rect x="550" y="94.0" width="34" height="82" rx="3" fill="#e4e4e4" stroke="#111" stroke-width="1.2"/>
+<text x="567" y="139" font-size="12" font-weight="600" fill="#111" text-anchor="middle">256</text>
+<rect x="600" y="82.0" width="34" height="106" rx="3" fill="#e4e4e4" stroke="#111" stroke-width="1.2"/>
+<text x="617" y="139" font-size="12" font-weight="600" fill="#111" text-anchor="middle">128</text>
+<rect x="650" y="70.0" width="34" height="130" rx="3" fill="#e4e4e4" stroke="#111" stroke-width="1.2"/>
+<text x="667" y="139" font-size="12" font-weight="600" fill="#111" text-anchor="middle">64</text>
+<path d="M428 235C465 235 455 335 494 335" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="500" y="305.0" width="34" height="60" rx="3" fill="#8a8a8a" stroke="#111" stroke-width="1.2"/>
+<text x="517" y="339" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">512</text>
+<rect x="550" y="294.0" width="34" height="82" rx="3" fill="#8a8a8a" stroke="#111" stroke-width="1.2"/>
+<text x="567" y="339" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">256</text>
+<rect x="600" y="282.0" width="34" height="106" rx="3" fill="#8a8a8a" stroke="#111" stroke-width="1.2"/>
+<text x="617" y="339" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">128</text>
+<rect x="650" y="270.0" width="34" height="130" rx="3" fill="#8a8a8a" stroke="#111" stroke-width="1.2"/>
+<text x="667" y="339" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">64</text>
+<text x="720" y="85" font-size="14" font-weight="600" fill="#111" text-anchor="start">IRF decoder</text>
+<text x="720" y="395" font-size="14" font-weight="600" fill="#111" text-anchor="start">DME decoder</text>
+<rect x="800" y="108" width="168" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="884" y="132" font-size="14" font-weight="600" fill="#111" text-anchor="middle">IRF</text>
+<text x="884" y="150" font-size="12" font-weight="400" fill="#444" text-anchor="middle">Intraretinal fluid</text>
+<rect x="800" y="208" width="168" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="884" y="232" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Background</text>
+<text x="884" y="250" font-size="12" font-weight="400" fill="#444" text-anchor="middle">Both decoders combined</text>
+<rect x="800" y="308" width="168" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="884" y="332" font-size="14" font-weight="600" fill="#111" text-anchor="middle">DME</text>
+<text x="884" y="350" font-size="12" font-weight="400" fill="#444" text-anchor="middle">Diabetic macular edema</text>
+<path d="M688 135L796 135" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M688 335L796 335" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M740 135V235" stroke="#111" stroke-width="1.5" fill="none"/>
+<path d="M740 335V235" stroke="#111" stroke-width="1.5" fill="none"/>
+<path d="M740 235L796 235" stroke="#111" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="407" y="30" font-size="12" font-weight="400" fill="#666" text-anchor="middle">Skip connections</text>
+<text x="32" y="448" font-size="12" font-weight="400" fill="#666" text-anchor="start">Block labels show feature channels</text>
+</svg>

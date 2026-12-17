@@ -13,8 +13,6 @@ I became interested in medical imaging after learning of a patient whose small r
 
 I am interested in deep learning for medical images, lesion segmentation, and extending my work from retinal OCT to CT, radiology and pathology.
 
-> **Seeking graduate study in medical imaging AI with a research assistantship, starting Fall 2027.**
-
 ## Health AI Projects
 
 ### Retinal OCT Segmentation

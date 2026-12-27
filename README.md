@@ -17,7 +17,6 @@ I like working on health software, medical images, search tools and frontend.
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/Yokisha/Portfolio/f8a1497f437b1ac451aa9af9272fe2df0710bf73/src/assets/ova-calendar.webp" alt="OvaRhythm calendar" width="32%">
       <img src="https://raw.githubusercontent.com/Yokisha/Portfolio/f8a1497f437b1ac451aa9af9272fe2df0710bf73/src/assets/ova-input.webp" alt="OvaRhythm cycle form" width="32%">
-      <img src="https://raw.githubusercontent.com/Yokisha/Portfolio/f8a1497f437b1ac451aa9af9272fe2df0710bf73/src/assets/ova-chat.webp" alt="OvaRhythm chatbot" width="32%">
       <br><b><a href="https://github.com/Yokisha/ovarythm-app">OvaRhythm</a></b>
       <br>Period tracking app with a chatbot that understands romanized Nepali. Flutter, Firebase, FastAPI.
     </td>

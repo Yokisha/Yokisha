@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/Yokisha/Portfolio/f8a1497f437b1ac451aa9af9272fe2df0710bf73/src/assets/mountains-dusk.webp" alt="Snowy mountains at dusk" width="100%">
-
 # Yokisha Poudel
 
 [Portfolio](https://yokisha-poudel.vercel.app) | [LinkedIn](https://www.linkedin.com/in/yokisha) | [Email](mailto:yokishaa.poudel@gmail.com)
